@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>산림기능사 기출 팟캐스트</title>
+    <link>https://namseongwoo73.github.io/forestry-podcast/</link>
+    <atom:link href="https://namseongwoo73.github.io/forestry-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>ko</language>
+    <description>산림기능사 필기 기출문제를 지우와 민호가 문제·보기·정답·핵심 해설 순으로 읽어 주는 팟캐스트입니다. 매일 오전 새 편이 추가됩니다.</description>
+    <itunes:author>지우와 민호</itunes:author>
+    <itunes:summary>산림기능사 필기 기출문제를 지우와 민호가 문제·보기·정답·핵심 해설 순으로 읽어 주는 팟캐스트입니다. 매일 오전 새 편이 추가됩니다.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Education"/>
+    <itunes:image href="https://namseongwoo73.github.io/forestry-podcast/cover.png"/>
+    <image>
+      <url>https://namseongwoo73.github.io/forestry-podcast/cover.png</url>
+      <title>산림기능사 기출 팟캐스트</title>
+      <link>https://namseongwoo73.github.io/forestry-podcast/</link>
+    </image>
+    <lastBuildDate>Mon, 28 Dec 2026 23:45:00 +0900</lastBuildDate>
+    <item>
+      <title>1편 · 조림 및 육림기술</title>
+      <link>https://namseongwoo73.github.io/forestry-podcast/</link>
+      <guid isPermaLink="true">https://namseongwoo73.github.io/forestry-podcast/audio/01_%EC%A1%B0%EB%A6%BC%EB%B0%8F%EC%9C%A1%EB%A6%BC%EA%B8%B0%EC%88%A0_32%EB%AC%B8%ED%95%AD.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 23:45:00 +0900</pubDate>
+      <description>산림기능사 필기 기출 복원 문제 중 조림 및 육림기술 32문항을 지우와 민호가 문제, 보기, 정답, 핵심 해설 순으로 읽어 줍니다. 종자와 묘목, 조림, 풀베기와 가지치기, 간벌까지 귀로 익히는 1편입니다.</description>
+      <enclosure url="https://namseongwoo73.github.io/forestry-podcast/audio/01_%EC%A1%B0%EB%A6%BC%EB%B0%8F%EC%9C%A1%EB%A6%BC%EA%B8%B0%EC%88%A0_32%EB%AC%B8%ED%95%AD.mp3" length="8200331" type="audio/mpeg"/>
+      <itunes:duration>17:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>지우와 민호</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2편 · 산림보호</title>
+      <link>https://namseongwoo73.github.io/forestry-podcast/</link>
+      <guid isPermaLink="true">https://namseongwoo73.github.io/forestry-podcast/audio/02_%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8_32%EB%AC%B8%ED%95%AD.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 23:45:00 +0900</pubDate>
+      <description>산림기능사 필기 기출 복원 문제 중 산림보호 32문항을 지우와 민호가 문제, 보기, 정답, 핵심 해설 순으로 읽어 줍니다. 수목 병해충, 산불, 방제법을 귀로 정리하는 2편입니다.</description>
+      <enclosure url="https://namseongwoo73.github.io/forestry-podcast/audio/02_%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8_32%EB%AC%B8%ED%95%AD.mp3" length="7778304" type="audio/mpeg"/>
+      <itunes:duration>16:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>지우와 민호</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>3편 · 임업기계일반</title>
+      <link>https://namseongwoo73.github.io/forestry-podcast/</link>
+      <guid isPermaLink="true">https://namseongwoo73.github.io/forestry-podcast/audio/03_%EC%9E%84%EC%97%85%EA%B8%B0%EA%B3%84%EC%9D%BC%EB%B0%98_31%EB%AC%B8%ED%95%AD.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 23:45:00 +0900</pubDate>
+      <description>산림기능사 필기 기출 복원 문제 중 임업기계일반 31문항을 지우와 민호가 문제, 보기, 정답, 핵심 해설 순으로 읽어 줍니다. 기계톱 구조와 안전, 벌목 작업, 집재 도구를 귀로 정리하는 3편입니다.</description>
+      <enclosure url="https://namseongwoo73.github.io/forestry-podcast/audio/03_%EC%9E%84%EC%97%85%EA%B8%B0%EA%B3%84%EC%9D%BC%EB%B0%98_31%EB%AC%B8%ED%95%AD.mp3" length="8324550" type="audio/mpeg"/>
+      <itunes:duration>17:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>지우와 민호</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
